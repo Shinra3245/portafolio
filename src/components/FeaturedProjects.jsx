@@ -7,7 +7,7 @@ import { techStack } from '../data/techstack'
 import './FeaturedProjects.css'
 
 // Orden de prioridad de la guía MIRAI (P1). Los slugs ausentes en los datos se omiten.
-export const FEATURED_SLUGS = ['atlas', 'vivaorden', 'recolecta', 'journey-to-mars']
+export const FEATURED_SLUGS = ['big-data-consumo-electrico', 'atlas', 'vivaorden', 'recolecta', 'journey-to-mars']
 
 const TECH_ICONS = techStack
   .flatMap((group) => group.items)
