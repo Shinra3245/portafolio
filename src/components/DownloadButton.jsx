@@ -10,8 +10,8 @@ import './DownloadButton.css'
 function DownloadButton() {
   const { t, i18n } = useTranslation()
   const isEnglish = (i18n.resolvedLanguage || i18n.language || 'es').startsWith('en')
-  const cvHref = isEnglish ? '/CV_General_Omar_Bolanos_EN.pdf' : '/CV_General_Omar_Bolanos_ES.pdf'
-  const cvName = isEnglish ? 'CV_General_Omar_Bolanos_EN.pdf' : 'CV_General_Omar_Bolanos_ES.pdf'
+  const cvHref = isEnglish ? '/CV_General_Omar_Bolanos_EN_Extendido.pdf' : '/CV_General_Omar_Bolanos_ES_Extendido.pdf'
+  const cvName = isEnglish ? 'CV_General_Omar_Bolanos_EN_Extendido.pdf' : 'CV_General_Omar_Bolanos_ES_Extendido.pdf'
 
   return (
     <div className="dl-tooltip">
